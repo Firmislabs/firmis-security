@@ -1,0 +1,23 @@
+{
+  "name": "firmis-security",
+  "owner": {
+    "name": "Firmis Labs",
+    "url": "https://firmislabs.com"
+  },
+  "metadata": {
+    "description": "AI agent security scanning, fixing, and compliance",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "firmis-security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/firmislabs/firmis-security.git"
+      },
+      "description": "AI agent security — scan, fix, triage, and compliance reports. 227 rules, 17 threat categories.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}

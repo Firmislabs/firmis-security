@@ -1,0 +1,9 @@
+{
+  "name": "firmis-security",
+  "version": "1.0.0",
+  "description": "AI agent security — scan any project for credential harvesting, prompt injection, tool poisoning, and 14 more threat categories. 227 detection rules. Auto-fix, triage, and compliance reports.",
+  "author": {
+    "name": "Firmis Labs",
+    "url": "https://firmislabs.com"
+  }
+}
